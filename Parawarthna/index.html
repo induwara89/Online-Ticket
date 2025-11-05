@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parawarthna Online Tickets</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+
+<body>
+    <h2>Parawarthna Online Ticket</h2>
+
+    <form id="ticketForm">
+        <input type="text" id="ticketNumber" placeholder="Enter Ticket Number" required>
+        <input type="text" id="name" placeholder="Enter Name" required>
+        <input type="tel" id="telephone" placeholder="Enter Telephone" required>
+        <button type="submit">Generate QR Code</button>
+        <button id="downloadBtn" type="button">Download QR Code (JPG)</button>
+    </form>
+
+
+    <div id="qrcode"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
